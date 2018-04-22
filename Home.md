@@ -10,6 +10,7 @@ basis for your own project or to offer suggestions via pull requests.
 The "reboot" Articles:
 
 1. [Egmde: Wayland reboot](https://community.ubuntu.com/t/egmde-wayland-reboot/)
+2. [Egmde: keymap and wallpaper](https://community.ubuntu.com/t/egmde-keymap-and-wallpaper)
 
 Earlier pre-"reboot" Articles:
 
