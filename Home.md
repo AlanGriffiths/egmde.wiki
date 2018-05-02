@@ -11,6 +11,7 @@ The "reboot" Articles:
 
 1. [Egmde: Wayland reboot](https://community.ubuntu.com/t/egmde-wayland-reboot/)
 2. [Egmde: keymap and wallpaper](https://community.ubuntu.com/t/egmde-keymap-and-wallpaper)
+3. [Egmde: integrating a launcher](https://community.ubuntu.com/t/egmde-integrating-a-launcher/)
 
 Earlier pre-"reboot" Articles:
 
