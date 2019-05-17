@@ -18,4 +18,4 @@ basis for your own project or to offer suggestions via pull requests.
 
 You can try egmde as your desktop, or as a window on your desktop. But remember, it is not a fully functional shell, just a "worked example" of using Mir written to accompany a set of blog posts.
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/egmde)
+[![egmde](https://snapcraft.io/egmde/badge.svg)](https://snapcraft.io/egmde)
